@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/command-cooldown)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Cooldown` `Rate Limit` `Anti-spam` `Bot` `Code`
 
 ## 🚀 Setup
