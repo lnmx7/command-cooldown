@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/command-cooldown)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Cooldown` `Rate Limit` `Anti-spam` `Bot` `Code`
+`Discord` `discord.js` `Cooldown` `Rate Limit` `Anti-Spam` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `cooldown.js` file next to `index.js`
